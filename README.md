@@ -3,6 +3,9 @@ Project done during Full Stack Software Engineering studies at Holberton School.
 It aims to learn about Big O notation and the time and space complexities of algorithms.
 The project also focuses on implementing and understanding different sorting algorithms such as Bubble Sort, Insertion Sort, Selection Sort, and Quick Sort, as well as comparing their performance in the best, average, and worst cases.
 
+![Willy Wonka](https://s3.amazonaws.com/intranet-projects-files/holbertonschool-low_level_programming/248/willy-wonka.png)
+
+
 ## Technologies
 * C files are compiled using gcc with the flags -Wall -Werror -Wextra -pedantic -std=gnu89
 * Tested on Ubuntu 20.04 LTS
